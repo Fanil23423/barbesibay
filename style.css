@@ -37,6 +37,7 @@ h1 {
     background-color: #FED215;
     font-size: 18px;
     font-weight: 600;
+    color: #000000;
 }
 
 .btn-light {
@@ -46,4 +47,6 @@ h1 {
     border: solid 2px;
     font-size: 18px;
     font-weight: 600;
+    color: #000000;
+
 }
